@@ -60,3 +60,8 @@ Through this project I practiced:
 BSc Computing Student
 Birkbeck, University of London
 
+---
+
+## 📄 Licence
+
+[MIT](LICENSE)
